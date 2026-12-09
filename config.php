@@ -1,9 +1,9 @@
 <?php
 session_start();
 $host = 'localhost';
-$dbname = 'event_booking_db';
+$dbname = 'e';
 $username = 'root';
-$password = 'Raunakshukla@gp4';
+$password = 'Rau';
 
 define('CLUB_NAME', 'Finix Club');
 define('CLUB_ADDRESS', 'Street, City, State - PIN');
@@ -12,10 +12,10 @@ define('CLUB_GSTIN', '');   // leave empty if not GST registered
 define('GST_RATE', 0);      // e.g. 18 if registered; ticket price is treated as GST-inclusive
 
 define('SMTP_HOST', 'smtp.gmail.com');
-define('SMTP_USER', 'raunakshuklaofficialwork@gmail.com');
+define('SMTP_USER', '');
 define('SMTP_PASS', 'bamxptnirurzlabw');   // Gmail: use an App Password
 define('SMTP_PORT', 587);
-define('MAIL_FROM', 'raunakshuklaofficialwork@gmail.com');
+define('MAIL_FROM', '');
 define('MAIL_FROM_NAME', 'JMI Gaming Club');
 
 try {
