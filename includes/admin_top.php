@@ -16,14 +16,7 @@ $adminName = $_SESSION['full_name'] ?? 'Admin';
 <link rel="stylesheet" href="assets/css/admin.css">
 </head>
 <body class="admin">
-  <style>
-    /* =========================================================
-   ADMIN PANEL - shadcn/ui "zinc dark" in plain CSS
-   Flat surfaces, 1px borders, ring focus, tiny radii, no glow.
-   Drop-in: every class name from the old file still works.
-   Add to <head> (optional, falls back to system fonts):
-   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-   ========================================================= */
+<style>
 :root{
   color-scheme:dark;
   /* shadcn tokens (zinc, dark) */
@@ -254,7 +247,7 @@ textarea.ad-input{min-height:88px;resize:vertical}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
-  </style>
+</style>
 <aside class="ad-sidebar" id="adSidebar" aria-label="Admin navigation">
   <a class="ad-brand" href="admin.php"><span class="mark"><?= icon('gamepad', 22) ?></span><?= e(CLUB_NAME) ?></a>
   <hr class="ad-hr">
